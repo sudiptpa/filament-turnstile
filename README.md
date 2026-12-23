@@ -11,7 +11,7 @@ Cloudflare Turnstile for Filament 5 and plain Laravel. Add `TurnstileInput` to a
 
 | Dependency | Version |
 |---|---|
-| PHP | 8.2 to 8.5 |
+| PHP | 8.2 to 8.6 |
 | Laravel | 12 and 13 |
 | Filament | 5.8.3 or later (optional) |
 
