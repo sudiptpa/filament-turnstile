@@ -7,6 +7,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [1.3.0] - 2026-12-23
+
 ### Added
 
 - PHP 8.6 support. Composer constraint is now `>=8.2,<8.7`, and CI tests PHP 8.6 with Laravel 12 and 13.
