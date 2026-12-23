@@ -9,7 +9,7 @@ composer test
 composer stan
 ```
 
-CI runs them on PHP 8.2 to 8.5 with Laravel 12 and 13, using the latest Filament 5.x.
+CI runs them on PHP 8.2 to 8.6 with Laravel 12 and 13, using the latest Filament 5.x.
 
 Filament 5.x releases before 5.8.3 have published security advisories, and Composer will not install them by default. Treat 5.8.3 as the lowest supported version.
 
